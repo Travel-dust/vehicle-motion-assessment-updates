@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 8,
-  "versionName": "0.7.0",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.0/vehicle-motion-0.7.0.apk",
-  "sizeBytes": 1937199,
-  "sha256": "8c936d9130547087ebac7a2661a43edd3bd5b78c7c9654338a4a6eb3b323dd68",
-  "publishedAt": "2026-12-30T14:44:38Z",
-  "releaseNotes": "v0.7.0：开始/结束行程、主页面去掉导出；返回键确认框（采集时自动结束行程、保存并上传）；辐射监测式 click 声音（稳定 60 次/分，随线性加速度加快）；行程结束自动压缩 zip 并上传本机项目库；新增磁力计/重力/无磁旋转矢量通道；采样率参数化（100/50/20 Hz）；主界面显示手机朝向。与 v0.6.0 同签名，可直接覆盖升级。"
+  "versionCode": 9,
+  "versionName": "0.7.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.1/vehicle-motion-0.7.1.apk",
+  "sizeBytes": 1941075,
+  "sha256": "c14b392a9826c88a033d6b11d6333f88d99799913d2b9206ab28c01e7f6c9d49",
+  "publishedAt": "2026-12-30T14:59:29Z",
+  "releaseNotes": "v0.7.1：启动即预览（7 路传感器实时刷新，动态/数值/图表/朝向/采样率/GNSS 车速，点开始行程才写文件采样）；声音频率改用平滑加速度 + 静息死区（稳定 60 次/分，节奏与屏幕一致）、独立线程绝对时间调度、MODE_STATIC 播放修复偶尔无声；诊断页新增声音 Hz 读数。同签名可直接覆盖升级。"
 }
