@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 10,
-  "versionName": "0.7.2",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.2/vehicle-motion-0.7.2.apk",
-  "sizeBytes": 1944639,
-  "sha256": "2b0a640cbe89b3b4f1c0e988f68f62982a515207d5aaa4a2a8b30d95659c4d84",
-  "publishedAt": "2026-12-30T15:22:20Z",
-  "releaseNotes": "v0.7.2：修预览小球不动（预览未激活动态场景）、声音彻底无声（MODE_STATIC 下 AudioTrack 状态检查误判）、上传 403（token 环境变量名不匹配导致 APK 内 token 为空）；新增上传状态显示（诊断页一行 + 历史列表每行 已上传/未上传）。同签名可覆盖升级，装好后之前积压的 zip 会在启动时自动补传。"
+  "versionCode": 11,
+  "versionName": "0.7.3",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.3/vehicle-motion-0.7.3.apk",
+  "sizeBytes": 1945907,
+  "sha256": "b628b868c0dbf1aecddc19007c4b273035cb0745acdec03584d21d0b572273e5",
+  "publishedAt": "2026-12-30T15:30:07Z",
+  "releaseNotes": "v0.7.3：声音频率随加速度变化更明显（静息死区 0.2 m/s²、增益 6 Hz/m/s²、上限 15 Hz）；首页新增「声音提示：开/关」按钮（与诊断页开关联动，录制中可即时开关）；修复 Android 15 下标题被状态栏遮住。同签名可覆盖升级。"
 }
