@@ -4,8 +4,8 @@
   "versionCode": 5,
   "versionName": "0.4.0",
   "apkUrl": "https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.4.0/vehicle-motion-0.4.0.apk",
-  "sizeBytes": 1838787,
-  "sha256": "1bb06c4df7336358e35443d5c232728e3b9b4a0e614ab3619dce5d5715b5e19b",
-  "publishedAt": "2026-12-30T07:43:13Z",
-  "releaseNotes": "新增应用内检查更新、APK 下载与安装前确认；下载后校验文件完整性和新旧签名。采集期间禁止更新，历史测试数据不参与网络请求。"
+  "sizeBytes": 1846707,
+  "sha256": "cb23f36c1ee0cb82d2ddb57037b2f59942c9dfa58421e33da13426390ca0b94d",
+  "publishedAt": "2026-12-30T08:14:12Z",
+  "releaseNotes": "新增应用内检查更新、APK 下载与安装前确认；下载后校验文件完整性和新旧签名。新增旧版数据导入，首次更换正式签名后可恢复历史记录并再次导出。采集期间禁止更新，历史测试数据不参与网络请求。"
 }
