@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 7,
-  "versionName": "0.6.0",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.6.0/vehicle-motion-0.6.0.apk",
-  "sizeBytes": 1922811,
-  "sha256": "bdde66d9b3886741ad4934fd7952fa72e53fc8314cf737bf0f58daa7fc7b0495",
-  "publishedAt": "2026-12-30T13:18:01Z",
-  "releaseNotes": "v0.6.0 稳定性修复：分屏/字体/语言/主题切换不再中断采集（采集状态移出 Activity）；停止采集改后台线程不再阻塞界面；传感器断流检测（>2s 无数据提示“采集中断”）与离开前台提示；取消定位授权不再误开始采集、仅大致位置权限会提示；新会话改存应用内部私有目录（旧外部目录记录仍在历史页可见）；旧版数据导入兼容不可重放内容流；更新下载可取消、进度节流；历史 ZIP 文件名去重；去掉 onDraw 与传感器热路径的逐帧分配；新增 Gradle Wrapper 与 CI。与 v0.5.0 同一签名，可直接覆盖升级。"
+  "versionCode": 8,
+  "versionName": "0.7.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.0/vehicle-motion-0.7.0.apk",
+  "sizeBytes": 1937199,
+  "sha256": "8c936d9130547087ebac7a2661a43edd3bd5b78c7c9654338a4a6eb3b323dd68",
+  "publishedAt": "2026-12-30T14:44:38Z",
+  "releaseNotes": "v0.7.0：开始/结束行程、主页面去掉导出；返回键确认框（采集时自动结束行程、保存并上传）；辐射监测式 click 声音（稳定 60 次/分，随线性加速度加快）；行程结束自动压缩 zip 并上传本机项目库；新增磁力计/重力/无磁旋转矢量通道；采样率参数化（100/50/20 Hz）；主界面显示手机朝向。与 v0.6.0 同签名，可直接覆盖升级。"
 }
