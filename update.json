@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 6,
-  "versionName": "0.5.0",
-  "apkUrl": "https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.5.0/vehicle-motion-0.5.0.apk",
-  "sizeBytes": 1870755,
-  "sha256": "6e7c41708b732bcb183e3a0da7724a82b53c315d8d560332a9759c9e6647c536",
-  "publishedAt": "2026-12-30T12:18:03Z",
-  "releaseNotes": "三维 XYZ 动态主界面（小球、拖尾、地面阴影、转向环）+ 相对惯性方向修正与阻尼回正；新增「历史」页（多选、全选、ZIP 导出、二次确认删除）；更新检查多通道降级（GitHub API → Fastly jsDelivr → jsDelivr CDN → GitHub Raw）。⚠ v0.5.0 起改用新签名（原签名密钥遗失，2026-12-30 重新生成）：v0.4.0 用户请先导出历史数据 → 卸载旧版 → 安装 v0.5.0 → 用「旧版数据导入」恢复。"
+  "versionCode": 7,
+  "versionName": "0.6.0",
+  "apkUrl": "https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.6.0/vehicle-motion-0.6.0.apk",
+  "sizeBytes": 1922811,
+  "sha256": "bdde66d9b3886741ad4934fd7952fa72e53fc8314cf737bf0f58daa7fc7b0495",
+  "publishedAt": "2026-12-30T13:18:01Z",
+  "releaseNotes": "v0.6.0 稳定性修复：分屏/字体/语言/主题切换不再中断采集（采集状态移出 Activity）；停止采集改后台线程不再阻塞界面；传感器断流检测（>2s 无数据提示“采集中断”）与离开前台提示；取消定位授权不再误开始采集、仅大致位置权限会提示；新会话改存应用内部私有目录（旧外部目录记录仍在历史页可见）；旧版数据导入兼容不可重放内容流；更新下载可取消、进度节流；历史 ZIP 文件名去重；去掉 onDraw 与传感器热路径的逐帧分配；新增 Gradle Wrapper 与 CI。与 v0.5.0 同一签名，可直接覆盖升级。"
 }
