@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 11,
-  "versionName": "0.7.3",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.3/vehicle-motion-0.7.3.apk",
-  "sizeBytes": 1945907,
-  "sha256": "b628b868c0dbf1aecddc19007c4b273035cb0745acdec03584d21d0b572273e5",
-  "publishedAt": "2026-12-30T15:30:07Z",
-  "releaseNotes": "v0.7.3：声音频率随加速度变化更明显（静息死区 0.2 m/s²、增益 6 Hz/m/s²、上限 15 Hz）；首页新增「声音提示：开/关」按钮（与诊断页开关联动，录制中可即时开关）；修复 Android 15 下标题被状态栏遮住。同签名可覆盖升级。"
+  "versionCode": 12,
+  "versionName": "0.7.4",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.4/vehicle-motion-0.7.4.apk",
+  "sizeBytes": 1946151,
+  "sha256": "27abb0a12bbcb0e7630586a2cc0bb7a84ce18b6962ef23691d3df0ae21bd6ff7",
+  "publishedAt": "2026-12-30T15:36:16Z",
+  "releaseNotes": "v0.7.4：声音改为连续流式合成（不再 stop/reloadStaticData，消除高频爆破声）；频率曲线改 sqrt（静息 1Hz，1 m/s²≈8.4Hz，2 m/s²≈11.9Hz，上限 20Hz），变化更明显；App 一启动就播声音（预览期也响），切后台停。同签名可覆盖升级。"
 }
