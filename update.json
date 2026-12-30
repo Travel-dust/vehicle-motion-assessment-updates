@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 5,
-  "versionName": "0.4.0",
-  "apkUrl": "https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.4.0/vehicle-motion-0.4.0.apk",
-  "sizeBytes": 1846707,
-  "sha256": "cb23f36c1ee0cb82d2ddb57037b2f59942c9dfa58421e33da13426390ca0b94d",
-  "publishedAt": "2026-12-30T08:14:12Z",
-  "releaseNotes": "新增应用内检查更新、APK 下载与安装前确认；下载后校验文件完整性和新旧签名。新增旧版数据导入，首次更换正式签名后可恢复历史记录并再次导出。采集期间禁止更新，历史测试数据不参与网络请求。"
+  "versionCode": 6,
+  "versionName": "0.5.0",
+  "apkUrl": "https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.5.0/vehicle-motion-0.5.0.apk",
+  "sizeBytes": 1870755,
+  "sha256": "6e7c41708b732bcb183e3a0da7724a82b53c315d8d560332a9759c9e6647c536",
+  "publishedAt": "2026-12-30T12:18:03Z",
+  "releaseNotes": "三维 XYZ 动态主界面（小球、拖尾、地面阴影、转向环）+ 相对惯性方向修正与阻尼回正；新增「历史」页（多选、全选、ZIP 导出、二次确认删除）；更新检查多通道降级（GitHub API → Fastly jsDelivr → jsDelivr CDN → GitHub Raw）。⚠ v0.5.0 起改用新签名（原签名密钥遗失，2026-12-30 重新生成）：v0.4.0 用户请先导出历史数据 → 卸载旧版 → 安装 v0.5.0 → 用「旧版数据导入」恢复。"
 }

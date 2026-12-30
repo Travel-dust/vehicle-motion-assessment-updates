@@ -4,8 +4,8 @@
 
 ## 当前版本
 
-- 版本：v0.4.0
-- versionCode：5
+- 版本：v0.5.0
+- versionCode：6
 - applicationId：`com.traveldust.vehiclemotion`
 - 最低系统：Android 8.0（API 26）
 
@@ -17,6 +17,8 @@ App 启动时会读取 [`update.json`](update.json)。发现更高 `versionCode`
 - 不上传传感器、定位、测试记录或设备文件。
 - 更新地址必须使用 HTTPS。
 - 新版 APK 必须沿用原发布签名，才能覆盖安装并保留历史数据。
+  - **v0.5.0（2026-12-30）起使用新签名**（原签名密钥遗失，重新生成）：v0.4.0 用户需先导出历史数据 → 卸载旧版 → 安装 v0.5.0 → 用「旧版数据导入」恢复；v0.5.0 之后的同签名版本可直接覆盖升级。
+  - 当前签名证书 SHA-256：`1b7588eb2cbca54af14888245bbd61e5b4f46361f5937a58ce21121020dfd3fd`
 
 ## 发布新版
 
