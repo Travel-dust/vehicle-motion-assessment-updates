@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 13,
-  "versionName": "0.7.5",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.7.5/vehicle-motion-0.7.5.apk",
-  "sizeBytes": 1946323,
-  "sha256": "facad96fb81e3aa2e2b3721d52ff5dac1b63e6dd15ceaff8a236990dfbdd2ca1",
-  "publishedAt": "2026-12-30T15:48:18Z",
-  "releaseNotes": "v0.7.5：上传重试更勤（回到前台 onStart 也重试，且有待传队列时每 30 秒重试一次；之前只在启动时重试）。同签名可覆盖升级。"
+  "versionCode": 14,
+  "versionName": "0.8.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.8.0/vehicle-motion-0.8.0.apk",
+  "sizeBytes": 1954703,
+  "sha256": "dadd89daeb3f15b3f3eb645dc8f6ac5199476a4fa8d98db02d1d9fde7a6d24ad",
+  "publishedAt": "2026-12-31T02:08:26Z",
+  "releaseNotes": "v0.8.0 内部重构：MainActivity 拆 controller（UpdateFlowController / LiveUiController）、三页布局拆 include、上传队列改 JSON 带退避重试（4xx 永久失败直接丢弃，408/429 除外）。无数据格式与权限变化，同签名可直接覆盖升级。"
 }
