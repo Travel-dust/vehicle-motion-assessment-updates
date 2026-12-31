@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 24,
-  "versionName": "0.11.1",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.11.1/vehicle-motion-0.11.1.apk",
-  "sizeBytes": 3429779,
-  "sha256": "b74f9af330a040b2eb5723b1f80144edbe5ae4b417d55951b7ebf594b3b27c2a",
-  "publishedAt": "2026-12-31T08:52:31Z",
-  "releaseNotes": "v0.11.1：俯仰改为连续仿射过渡（去掉重影）；尾焰按模型实测喷口重新对准。"
+  "versionCode": 25,
+  "versionName": "0.12.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.0/vehicle-motion-0.12.0.apk",
+  "sizeBytes": 3433831,
+  "sha256": "9702542fe84787ac29d6d2ea59fa6dea4b2d9626e07a3e0aa21b9a9cc7db9e9e",
+  "publishedAt": "2026-12-31T13:42:02Z",
+  "releaseNotes": "v0.12.0：息屏续录（前台服务 + WakeLock），息屏/切后台不再停止采集。"
 }
