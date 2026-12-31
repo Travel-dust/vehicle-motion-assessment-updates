@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 17,
-  "versionName": "0.8.3",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.8.3/vehicle-motion-0.8.3.apk",
-  "sizeBytes": 1959651,
-  "sha256": "019f554c0c44109f50562cad2de8876a576ea3699959135243edbadc0a6e4c9a",
-  "publishedAt": "2026-12-31T03:45:29Z",
-  "releaseNotes": "v0.8.3：三维场景小球换成战斗机模型，歼-20/歼-35/歼-36/歼-50 四机型可选（主页“机型”按钮切换），尾部加力喷口带马赫环。同签名可直接覆盖升级。"
+  "versionCode": 18,
+  "versionName": "0.9.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.9.0/vehicle-motion-0.9.0.apk",
+  "sizeBytes": 2825239,
+  "sha256": "7f110f956e4ecf468ed6bdf0dbed6afe1178bda91c21498c430289d1f913178f",
+  "publishedAt": "2026-12-31T03:59:21Z",
+  "releaseNotes": "v0.9.0：三维机型换成真实 3D 模型渲染质感（歼-20/歼-35/歼-36/歼-50），新增喷气发动机音效，随加速与转向自动变化。同签名可直接覆盖升级。"
 }
