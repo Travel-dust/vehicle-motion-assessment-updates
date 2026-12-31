@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 15,
-  "versionName": "0.8.1",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.8.1/vehicle-motion-0.8.1.apk",
-  "sizeBytes": 1954999,
-  "sha256": "23a31584a544d62fdca72b218689dace012a6026b517aa3ed2aef90c77cff7d2",
-  "publishedAt": "2026-12-31T02:23:33Z",
-  "releaseNotes": "v0.8.1：主界面三维场景改为“正后方偏上、斜向下看”的透视相机（仰角 32°、偏航 12°），方盒不再歪斜。无数据格式与权限变化，同签名可直接覆盖升级。"
+  "versionCode": 16,
+  "versionName": "0.8.2",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.8.2/vehicle-motion-0.8.2.apk",
+  "sizeBytes": 1956143,
+  "sha256": "4e0ef8e8cdc7442bf00c53b5f0be31ca37f595419f0fec188df6454089d5c30c",
+  "publishedAt": "2026-12-31T03:13:35Z",
+  "releaseNotes": "v0.8.2：三维场景视角可拖动调整（左右转方位、上下改俯仰，长按复位），角度自动记住；默认改回正后方（yaw 0° / 俯仰 32°）。同签名可直接覆盖升级。"
 }
