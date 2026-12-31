@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 23,
-  "versionName": "0.11.0",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.11.0/vehicle-motion-0.11.0.apk",
-  "sizeBytes": 3429787,
-  "sha256": "377856a8616219b5fc1c66a3fe459af8318c49aa7252ff38a80bcf28d92f6a7c",
-  "publishedAt": "2026-12-31T06:19:49Z",
-  "releaseNotes": "v0.11.0：俯仰更平滑（8 档插值）；声音分两种音色（探测仪/尾焰，主页切换）；尾焰音重做。同签名可直接覆盖升级。"
+  "versionCode": 24,
+  "versionName": "0.11.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.11.1/vehicle-motion-0.11.1.apk",
+  "sizeBytes": 3429779,
+  "sha256": "b74f9af330a040b2eb5723b1f80144edbe5ae4b417d55951b7ebf594b3b27c2a",
+  "publishedAt": "2026-12-31T08:52:31Z",
+  "releaseNotes": "v0.11.1：俯仰改为连续仿射过渡（去掉重影）；尾焰按模型实测喷口重新对准。"
 }
