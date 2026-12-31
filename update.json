@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 26,
-  "versionName": "0.12.1",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.1/vehicle-motion-0.12.1.apk",
-  "sizeBytes": 3433999,
-  "sha256": "1ebd924b31f3607c7a57422600033f928143b037db60ccd721b1530ee224a400",
-  "publishedAt": "2026-12-31T14:03:09Z",
-  "releaseNotes": "v0.12.1：修复上传 token 未打进 APK 导致 403；401/403 保留重试。"
+  "versionCode": 27,
+  "versionName": "0.12.2",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.2/vehicle-motion-0.12.2.apk",
+  "sizeBytes": 3434015,
+  "sha256": "45840952a934bae9037fa838e294a37b35cc62e8c46c06d0a308399be77123b4",
+  "publishedAt": "2026-12-31T14:13:58Z",
+  "releaseNotes": "v0.12.2：更新检查源 GitHub Raw 优先（jsDelivr 缓存太久）。"
 }
