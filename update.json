@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 19,
-  "versionName": "0.10.0",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.10.0/vehicle-motion-0.10.0.apk",
-  "sizeBytes": 2673343,
-  "sha256": "845c8f399655c22999255a29acdf036e97fe40f8df4b0c25fa577d5555589b23",
-  "publishedAt": "2026-12-31T05:13:00Z",
-  "releaseNotes": "v0.10.0：四机型换成更像真机的模型（修复方向与叠加）；飞机俯仰/横滚跟随手机姿态；加力尾焰重做。同签名可直接覆盖升级。"
+  "versionCode": 20,
+  "versionName": "0.10.1",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.10.1/vehicle-motion-0.10.1.apk",
+  "sizeBytes": 2674351,
+  "sha256": "415f6463d535580c591cc81383b3d7f1ab3f04b6e7f0fc96fc020aa03f60021e",
+  "publishedAt": "2026-12-31T05:34:11Z",
+  "releaseNotes": "v0.10.1：修复俯仰方向；去掉飞机外圈圆形线条；尾焰重做（油门低蓝冷、高橙白热，马赫环随油门变多）。同签名可直接覆盖升级。"
 }
