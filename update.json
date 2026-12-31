@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 27,
-  "versionName": "0.12.2",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.2/vehicle-motion-0.12.2.apk",
-  "sizeBytes": 3434015,
-  "sha256": "45840952a934bae9037fa838e294a37b35cc62e8c46c06d0a308399be77123b4",
-  "publishedAt": "2026-12-31T14:13:58Z",
-  "releaseNotes": "v0.12.2：更新检查源 GitHub Raw 优先（jsDelivr 缓存太久）。"
+  "versionCode": 28,
+  "versionName": "0.12.3",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.3/vehicle-motion-0.12.3.apk",
+  "sizeBytes": 3433699,
+  "sha256": "8ecd854bd33b99e7363852d79e844ed2c9a690399d8776ca93eda126a32c7396",
+  "publishedAt": "2026-12-31T14:39:53Z",
+  "releaseNotes": "v0.12.3：修复 location.csv 未创建（无预览定位复用时会丢定位）。"
 }
