@@ -4,8 +4,8 @@
 
 ## 当前版本
 
-- 版本：v0.12.3
-- versionCode：28
+- 版本：v0.13.0
+- versionCode：29
 - applicationId：`com.traveldust.vehiclemotion`
 - 最低系统：Android 8.0（API 26）
 

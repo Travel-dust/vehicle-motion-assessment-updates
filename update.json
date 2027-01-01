@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "applicationId": "com.traveldust.vehiclemotion",
-  "versionCode": 28,
-  "versionName": "0.12.3",
-  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.12.3/vehicle-motion-0.12.3.apk",
-  "sizeBytes": 3433699,
-  "sha256": "8ecd854bd33b99e7363852d79e844ed2c9a690399d8776ca93eda126a32c7396",
-  "publishedAt": "2026-12-31T14:39:53Z",
-  "releaseNotes": "v0.12.3：修复 location.csv 未创建（无预览定位复用时会丢定位）。"
+  "versionCode": 29,
+  "versionName": "0.13.0",
+  "apkUrl": "https://gh-proxy.com/https://github.com/Travel-dust/vehicle-motion-assessment-updates/releases/download/v0.13.0/vehicle-motion-0.13.0.apk",
+  "sizeBytes": 3437711,
+  "sha256": "d1a761854855117ec8644cb7710d8af1072aee468c9e4f96a687239e2f7c833a",
+  "publishedAt": "2027-01-01T08:17:30Z",
+  "releaseNotes": "v0.13.0：上传改为默认手动（诊断页「录完自动上传」开关默认关）+ 历史页新增「上传所选」按钮；服务端按 IP 限速（默认 10 次/小时）+ 请求体上限 200MB。"
 }
